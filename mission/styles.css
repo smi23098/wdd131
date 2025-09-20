@@ -5,19 +5,20 @@ body {
   line-height: 1.5;
   margin: 0;
   padding: 0;
-  display: flex;
-  justify-content: center; /* centers content horizontally */
+  background-color: #fff;
 }
 
-main {
+/* Container to center content */
+.container {
   max-width: 600px;
-  margin: 20px;
+  margin: 0 auto;
+  padding: 40px 20px;
 }
 
 /* Header styling */
 header {
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
 }
 
 header h1 {
@@ -30,25 +31,33 @@ header h2 {
   color: #006EB6;
   font-weight: normal;
   margin-top: 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
 }
 
-/* Paragraphs */
+/* Main content */
 main p {
   text-align: left;
   margin-bottom: 20px;
 }
 
-/* List */
 main ul {
-  padding-left: 20px; /* keeps bullet list indented */
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+main ul li {
+  margin-bottom: 10px;
+  text-align: left;
 }
 
 /* Footer logo */
 footer {
   text-align: center;
-  margin-top: 30px;
+  margin-top: 40px;
 }
 
 footer img {
-  width: 150px; /* scales the logo down */
+  width: 150px;
 }
+
