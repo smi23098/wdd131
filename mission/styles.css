@@ -1,0 +1,54 @@
+/* Global defaults */
+body {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center; /* centers content horizontally */
+}
+
+main {
+  max-width: 600px;
+  margin: 20px;
+}
+
+/* Header styling */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+header h2 {
+  color: #006EB6;
+  font-weight: normal;
+  margin-top: 0;
+}
+
+/* Paragraphs */
+main p {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+/* List */
+main ul {
+  padding-left: 20px; /* keeps bullet list indented */
+}
+
+/* Footer logo */
+footer {
+  text-align: center;
+  margin-top: 30px;
+}
+
+footer img {
+  width: 150px; /* scales the logo down */
+}
